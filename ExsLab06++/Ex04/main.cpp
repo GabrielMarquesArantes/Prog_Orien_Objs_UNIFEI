@@ -1,0 +1,26 @@
+// Fig. 11.5: fig11_05.cpp
+// Demonstrating class PhoneNumber's overloaded stream insertion
+// and stream extraction operators.
+#include <iostream>
+#include "telefone.h"
+using namespace std;
+int main()
+{
+ PhoneNumber phone; // create object phone
+ cout << "Enter phone number in the form (12) 34567-8901:" << endl;
+ // cin >> phone invokes operator>> by implicitly issuing
+ // the global function call operator>>( cin, phone )
+ cin >> phone;
+ cout << "The phone number entered was: ";
+ // cout << phone invokes operator<< by implicitly issuing
+ // the global function call operator<<( cout, phone )
+ cout << phone << endl;
+} // end main
+/**************************************************************************
+* (C) Copyright 1992-2010 by Deitel & Associates, Inc. and *
+* Pearson Education, Inc. All Rights Reserved. *
+* *
+* DISCLAIMER: The authors and publisher of this book have used their *
+* best efforts in preparing the book. These efforts include the *
+* development, research, and testing of the theories and programs *
+* to determine their effectiveness. The authors and publisher make */
